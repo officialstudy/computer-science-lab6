@@ -185,10 +185,7 @@ Joomla — это свободная система управления кон�
 3. CLI. https://guide.joomla.org/ru/rukovodstvo-polzovatelya-poyasneniya/interfejs-komandnoj-stroki/ispolzovanie-cli
 4. API. https://manual.joomla.org/docs/next/web-services-api/
 5. API. https://magazine.joomla.org/component/content/article/web-services-api-interface-explained?Itemid=&catid=242
+
+Compare
 6. API. https://docs.joomla.org/J4.x:Joomla_Core_APIs
 7. About Joomla. https://www.joomla.org/about-joomla.html
-
-
-
-
-
